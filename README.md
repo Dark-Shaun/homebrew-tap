@@ -1,8 +1,12 @@
 # Homebrew tap for Notch Studio
 
 ```bash
-brew install --cask dark-shaun/tap/notch-studio
+brew tap dark-shaun/tap
+brew trust dark-shaun/tap
+brew install --cask notch-studio
 ```
+
+Homebrew asks you to trust a tap before installing from it; the second line does that.
 
 [Notch Studio](https://github.com/Dark-Shaun/NotchStudio) is a free, open-source Mac app for
 designing your own MacBook notch island. macOS 14 or later, Apple Silicon and Intel.
